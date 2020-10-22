@@ -21,3 +21,15 @@ Once these have been done you are ready to program.
 Every C++ code written in Arduino will have a void setup() and a void loop() function. Setup() is where you declare pins and setup the serial and loop() is were your main code should be. 
 
 Arduino has many functions to help with programming, [here](https://www.arduino.cc/reference/en/) is the link to their functions. The goal of the program here is to turn on the dot LED with a digital out pin, read values from the phototransistor with an analog in pin and turn on the red LED only when the phototransistor values drops below a threshold value. There are various code files in this repo, refer to [this](https://github.com/S-odland/NURC-Workshop-2020/blob/main/starterCode/starterCode.ino) code if you need help.
+
+## Programming the ESP32
+
+Once you've written your code, verify it so that you know there are no errors in your code my pressing the check button on the bar above your code in Arduino IDE. Once this has been done, click the right arrow button to program your board (make sure the board is plugged in and you have the right COM port and board selected!).
+
+You can verify that your program functions as intended by printing values to the serial monitor (the magnifying glass looking button to the far right of Arduino IDE) or by flashing an LED when something happens. 
+
+## Threshold Values for the Phototransistor
+
+Once we have successfully programmed the board when can find threshold values. To do this, simply print out the values read from the phototransistor to the serial monitor and see what values you get when you block off the light going into the phototransistor from the dot LED.
+
+Once you have all the above done feel free to move onto the [BLE Communication](https://github.com/S-odland/NURC-Workshop-2020/wiki/BLE-Communication) section of the Wiki.
