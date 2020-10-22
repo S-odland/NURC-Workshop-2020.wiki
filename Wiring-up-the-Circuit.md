@@ -27,3 +27,17 @@ Phototransistor:
 
 [Phototransistor Wiring](https://github.com/S-odland/NURC-Workshop-2020/blob/main/phototransistorWiring.jpg)
 
+### Assembling the ESP32 Motion Sensor Circuit
+
+In addition to the above steps you're going to have to:
+* Connect the breadboard ground rail to the ESP32 GND pin
+* Connect the breadboard power rail to the ESP32 USB pin
+* Connect the ground and power rail on one side with a capacitor to reduce noise
+* Connect the ground rails and power rails on either side with wires
+* Add in the red LED, dot LED and phototransistor 
+
+Below is how I have my circuit set up:
+![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/phototransitorLEDcircuit.jpg)
+
+
+
