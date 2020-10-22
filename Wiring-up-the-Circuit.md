@@ -17,7 +17,7 @@ LED (red and dot):
 * Short lead = voltage out (i.e. Ground)
 * Connect a 330 ohm resistor to the ground side 
 
-[LED Wiring](https://github.com/S-odland/NURC-Workshop-2020/blob/main/LEDwiring.jpg)
+[LED Wiring](https://github.com/S-odland/NURC-Workshop-2020/blob/main/Images/LEDwiring.jpg)
 
 Phototransistor:
 * Short lead = voltage in
@@ -25,7 +25,7 @@ Phototransistor:
 * Connect a 10K ohm resistor to the ground side
 * Connect the analog input to the ground side as well
 
-[Phototransistor Wiring](https://github.com/S-odland/NURC-Workshop-2020/blob/main/phototransistorWiring.jpg)
+[Phototransistor Wiring](https://github.com/S-odland/NURC-Workshop-2020/blob/main/Images/phototransistorWiring.jpg)
 
 ## Assembling the ESP32 Motion Sensor Circuit
 
@@ -38,7 +38,7 @@ In addition to the above steps you're going to have to:
 
 Below is how I have my circuit set up:
 
-![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/phototransitorLEDcircuit.jpg)
+![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/Images/phototransitorLEDcircuit.jpg)
 
 
 ## Very Very Import Note:
