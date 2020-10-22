@@ -9,11 +9,13 @@
 * Red LED
 * Clear Dot LED
 * Phototransistor
+* A laser
 * 1 micro-Farad Capacitor
 * One Battery Pack (4 slots)
 * Four Double A Batteries
 * A lot of pre-cut, pre-stripped wires
 * Speaker (round black disk)
+* A piece of retroreflective tape
 
 The components should come like this:
 ![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/IMG-3605.jpg)
