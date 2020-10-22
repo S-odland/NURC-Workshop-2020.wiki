@@ -37,7 +37,12 @@ In addition to the above steps you're going to have to:
 * Add in the red LED, dot LED and phototransistor 
 
 Below is how I have my circuit set up:
+
 ![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/phototransitorLEDcircuit.jpg)
 
+
+## Very Very Import Note:
+
+The wiring in this circuit is very messy. For a larger circuit this would not fly. Typically we would want to color code our digital ins and analog outs and make the length of the wires exactly what they need to be. I am using the wires you will be using, so for this simple circuit it is okay to not worry about how it looks so long as no exposed wires (the conductive part) touch each other. 
 
 
