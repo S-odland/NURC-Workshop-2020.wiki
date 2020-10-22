@@ -2,7 +2,7 @@
 
 ### Here I will walk your through the steps and content of building our Motion Sensor using the basic knowledge we learned in the earlier parts of this workshop.
 
-### Before moving onto assembling the circuitry of our motion sensor first make sure we've got all the necessary components:
+## Before moving onto assembling the circuitry of our motion sensor first make sure we've got all the necessary components:
 * ESP32 Microcontroller
 * 330 ohm Resistor
 * 10k ohm Resistor
@@ -19,3 +19,5 @@ The components should come like this:
 ![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/IMG-3605.jpg)
 
 Once you've verified that you have everything you need move onto [Wiring up the Circuit](https://github.com/S-odland/NURC-Workshop-2020/wiki/Wiring-up-the-Circuit)
+
+### I will be hosting Zoom info sessions weekly to answer questions about the workshop if there are any. Zoom Link and Meeting time to come soon.
