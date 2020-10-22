@@ -13,4 +13,7 @@ Before moving onto assembling the circuitry of our motion sensor first make sure
 * One Battery Pack (4 slots)
 * Four Double A Batteries
 * A lot of pre-cut, pre-stripped wires
-* Speaker 
+* Speaker (round black disk)
+
+The components should come like this:
+![](https://mail.google.com/mail/u/1?ui=2&ik=817dba9397&attid=0.1.1&permmsgid=msg-f:1681272958912867266&th=175514d92e78abc2&view=fimg&sz=s0-l75-ft&attbid=ANGjdJ-3Wc--OFoo5lWgzdSao7SDl00Ixw_rGnfi9T3p91ms3r-mF0lEPRsGwKPcg-2p3-8pV66VQjoRWDAW3YlAewhGcTwYQ2dRyu5M0MK_kArhs40XmocZ7qjGwk8&disp=emb)
