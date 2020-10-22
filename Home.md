@@ -14,7 +14,7 @@
 * One Battery Pack (4 slots)
 * Four Double A Batteries
 * A lot of pre-cut, pre-stripped wires
-* Speaker (round black disk)
+* Speaker (round black disk) -- we likely won't be using this, it will just be something you can use if you want to
 * A piece of retroreflective tape
 
 The components should come like this:
