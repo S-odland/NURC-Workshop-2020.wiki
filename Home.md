@@ -1,4 +1,4 @@
-## Welcome to the NURC-Workshop-2020 wiki!
+# Welcome to the NURC-Workshop-2020 wiki!
 
 ### Here I will walk your through the steps and content of building our Motion Sensor using the basic knowledge we learned in the earlier parts of this workshop.
 
@@ -17,3 +17,5 @@
 
 The components should come like this:
 ![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/IMG-3605.jpg)
+
+Once you've verified that you have everything you need move onto [Wiring up the Circuit](https://github.com/S-odland/NURC-Workshop-2020/wiki/Wiring-up-the-Circuit)
