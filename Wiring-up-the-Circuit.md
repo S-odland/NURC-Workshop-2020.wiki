@@ -1,14 +1,14 @@
 The way you wire up the circuit will be dependent on the analog inputs and digital outputs you choose in your code for the ESP32. A pinout of the esp32 can be seen [here](https://github.com/S-odland/NURC-Workshop-2020/wiki/Wiring-up-the-Circuit). I Used A4 for the phototransistor, 21 for the laser and 14 for the red LED, 
 but feel free to used any pins you'd like. For this section however, the laser will be replaced with a dot LED so we can read values from the phototransistor more readily. 
 
-### Analog IO vs. Digital IO -- What's the Difference?
+## Analog IO vs. Digital IO -- What's the Difference?
 
 * Think of analog as a gradient of values which can vary from 0 - 1024 or to 4096 or another value depending in the input voltage
 * Think of digital as on/off where it's either a 1 or 0 (1 is on, 0 is off)
 
 A phototransistor will give a range of values and we want to read these values, therefore will be using an analog input. We want the laser to just be on or off, so we will use a digital output for this component. Specifying input vs. output will be done in the [Reading in Values from the Phototransistor ](https://github.com/S-odland/NURC-Workshop-2020/wiki/Reading-in-Values-from-the-Phototransistor) section.
 
-### Wiring it all up
+## Wiring it all up
 
 If you've read the Digital Output section of the google doc you should know how to wire up an LED, if not let's run through it real quick for an LED and phototransistor
 
@@ -27,7 +27,7 @@ Phototransistor:
 
 [Phototransistor Wiring](https://github.com/S-odland/NURC-Workshop-2020/blob/main/phototransistorWiring.jpg)
 
-### Assembling the ESP32 Motion Sensor Circuit
+## Assembling the ESP32 Motion Sensor Circuit
 
 In addition to the above steps you're going to have to:
 * Connect the breadboard ground rail to the ESP32 GND pin
