@@ -16,4 +16,4 @@ Before moving onto assembling the circuitry of our motion sensor first make sure
 * Speaker (round black disk)
 
 The components should come like this:
-![](https://lh3.googleusercontent.com/Bf-3xR5dA18wlivoAY_MeKwG2vcSDUzqiYvRnWrQIWLI7riRgMxbGEcCU98S12YGM_ds=s141)
+![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/IMG-3605.jpg)
