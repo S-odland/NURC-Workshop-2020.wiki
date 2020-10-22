@@ -8,11 +8,5 @@ There are two very important parts of Bluetooth communication that we’ll go ov
 
 Once you have done this, find the COM port using the method described in the previous section. Once you have found the COM port of the Bluetooth connection, switch the COM port in Arduino IDE to the COM port and open up the serial monitor. If you loaded the BT_test.ino you should see “hello world” every second on the Bluetooth serial monitor and “checking” every second on the wired serial monitor. 
 
-Now you can plug in your battery pack to the circuit and remove the USB connection. To do this, we will have to change some of the wiring:
-* Unplug the USB from your ESP32
-* Plug the red wire of the battery pack into the power rail and the black wire of the battery pack into the ground rail
-* Connect the battery power rail to the BAT pin on the ESP32
-
-Be vary careful not to plug ground or power into anything but their associated pins (i.e. ground to ground and power to bat).
-
 Once this has been done, feel free to move onto the [Creating our Motion Sensor](https://github.com/S-odland/NURC-Workshop-2020/wiki/Creating-our-Motion-Sensor) section of the Wiki.
+
