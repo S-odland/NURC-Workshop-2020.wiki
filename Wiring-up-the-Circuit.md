@@ -35,6 +35,7 @@ In addition to the above steps you're going to have to:
 * Connect the ground and power rail on one side with a capacitor to reduce noise
 * Connect the ground rails and power rails on either side with wires
 * Add in the red LED, dot LED and phototransistor 
+* Point the phototransistor and dot LED at each other as seen in the picture below
 
 Below is how I have my circuit set up:
 
