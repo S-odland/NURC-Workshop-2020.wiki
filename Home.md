@@ -21,3 +21,4 @@ The components should come like this:
 Once you've verified that you have everything you need move onto [Wiring up the Circuit](https://github.com/S-odland/NURC-Workshop-2020/wiki/Wiring-up-the-Circuit)
 
 ### I will be hosting Zoom info sessions weekly to answer questions about the workshop if there are any. Zoom Link and Meeting time to come soon.
+### ALSO, please take care of the ESP32's we will ask for those back at the end of the workshop (if you can't ship it don't worry, just hold onto it until everyone is hopefully back on campus)
