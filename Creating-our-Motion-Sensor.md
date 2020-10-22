@@ -1,10 +1,15 @@
 Now that we have all the functionality we will need to create our motion sensor it's time to set the rest up. Now you can plug in your battery pack to the circuit and remove the USB connection. To do this, we will have to change some of the wiring:
 
 * Unplug the USB from your ESP32
+* Remove the wire connecting the power rails of the breadboard
+     * Keep the ground wire because we will want common ground for the whole circuit
+     * We will be have one rail be the battery voltage and the other rail being a 3V output of the ESP32
+* Only the laser and bat pin should be hooked up to the battery voltage rail 
 * Plug the red wire of the battery pack into the power rail and the black wire of the battery pack into the ground rail
 * Connect the battery power rail to the BAT pin on the ESP32
 * Remove the dot LED portion of the circuit
 * Add the laser
+     * Red wire to power rail and blue wire to ground rail
      * You can rotate the head of the laser to spread the laser beam that comes out of it. This ensures that the reflected light from the laser will hit the phototransistor
      * When we set up the motion sensor we will tape the laser in place
 * IMPORTANT: never leave all the batteries in the battery pack when it's not plugged into the breadboard. Sometimes the pack might melt if you do that. So when you're not using the battery pack make sure to have at least one battery out. I just remove all the batteries just in case when I'm not using it
