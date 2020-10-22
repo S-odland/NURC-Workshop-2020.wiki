@@ -12,3 +12,7 @@ Now you can plug in your battery pack to the circuit and remove the USB connecti
 * Unplug the USB from your ESP32
 * Plug the red wire of the battery pack into the power rail and the black wire of the battery pack into the ground rail
 * Connect the battery power rail to the BAT pin on the ESP32
+
+Be vary careful not to plug ground or power into anything but their associated pins (i.e. ground to ground and power to bat).
+
+Once this has been done, feel free to move onto the [Creating our Motion Sensor](https://github.com/S-odland/NURC-Workshop-2020/wiki/Creating-our-Motion-Sensor) section of the Wiki.
