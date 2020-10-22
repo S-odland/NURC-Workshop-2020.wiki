@@ -1,5 +1,4 @@
-The way you wire up the circuit will be dependent on the analog inputs and digital outputs you choose in your code for the ESP32. A pinout of the esp32 can be seen [here](https://github.com/S-odland/NURC-Workshop-2020/wiki/Wiring-up-the-Circuit). I Used A4 for the phototransistor, 21 for the laser and 14 for the red LED, 
-but feel free to used any pins you'd like. For this section however, the laser will be replaced with a dot LED so we can read values from the phototransistor more readily. 
+The way you wire up the circuit will be dependent on the analog inputs and digital outputs you choose in your code for the ESP32. A pinout of the esp32 can be seen [here](https://github.com/S-odland/NURC-Workshop-2020/wiki/Wiring-up-the-Circuit). I Used A4 for the phototransistor, 21 for the dot LED and 14 for the red LED, but feel free to used any pins you'd like. For this section however, the laser will be replaced with a dot LED so we can read values from the phototransistor more readily. When we use the laser we won't be connecting its input to the ESP, just straight to the battery.
 
 ## Analog IO vs. Digital IO -- What's the Difference?
 
