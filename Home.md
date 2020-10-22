@@ -16,4 +16,4 @@ Before moving onto assembling the circuitry of our motion sensor first make sure
 * Speaker (round black disk)
 
 The components should come like this:
-![](file:///C:/Users/scott/Pictures/IMG-3605.jpg)
+![](https://lh3.googleusercontent.com/Bf-3xR5dA18wlivoAY_MeKwG2vcSDUzqiYvRnWrQIWLI7riRgMxbGEcCU98S12YGM_ds=s141)
