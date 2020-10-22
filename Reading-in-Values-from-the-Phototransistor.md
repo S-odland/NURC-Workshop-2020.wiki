@@ -4,13 +4,13 @@ We will be programming in Arduino IDE. If you don't have it downloaded [here](ht
 
 ## Setting up Arduino
 
-# Board
+### Board
 
 The ESP Board Library should come preinstalled with Arduino, if it isn't you can refer to [this](https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/) link to install the board library. Once you know that you have it follow the below image to setup the our ESP32 as the board your programming.
 
 ![](https://github.com/S-odland/NURC-Workshop-2020/blob/main/Images/boardsManager.jpg)
 
-# COM Port
+### COM Port
 
 Your COM port is the USB port that your ESP32 is plugged into. In Windows and Linux you can go to the device manager to find the COM port. For Mac you can go to “about this mac → more info → system report” to find the COM ports. If you are having trouble with this, google is your ally. Once you've found your port got to Tools --> Port and select your COM port. 
 
