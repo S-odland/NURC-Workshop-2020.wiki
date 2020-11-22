@@ -6,7 +6,7 @@ Now that we have all the functionality we will need to create our motion sensor 
      * We will be have one rail be the battery voltage and the other rail being a 3V output of the ESP32
 * Only the laser and bat pin should be hooked up to the battery voltage rail 
 * Plug the red wire of the battery pack into the power rail and the black wire of the battery pack into the ground rail
-* Connect the battery power rail to the BAT pin on the ESP32
+* Connect the battery power rail to the BAT pin on the ESP32 (I've found that this also works by keeping the USB pin connected to the battery voltage)
 * Remove the dot LED portion of the circuit
 * Add the laser
      * Red wire to power rail and blue wire to ground rail
